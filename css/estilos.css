@@ -1,0 +1,28 @@
+/* Títulos */
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    color: darkblue;
+}
+
+h2 {
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: overline;
+    color: darkgreen;
+}
+
+/* Párrafos */
+p {
+    text-align: justify;
+  
+}
+
+/* Imágenes */
+img {
+    width: 200px;       
+    height: 150px;       
+    border-radius: 15px; 
+    margin: 10px;  
+}
